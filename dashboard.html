@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Welcome | Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form-box" style="text-align: center;">
+            <div class="success-icon-box">
+                <i class="fa-solid fa-circle-check" style="font-size: 4rem; color: #10b981; margin-bottom: 20px; display: inline-block;"></i>
+            </div>
+            <h2>Welcome!</h2>
+            <p class="subtitle" style="margin-bottom: 24px;">Successfully logged in to your account.</p>
+            
+            <div style="background: rgba(255,255,255,0.02); padding: 20px; border-radius: 12px; border: 1px solid var(--panel-border); margin-bottom: 24px;">
+                <p style="font-size: 0.95rem; color: var(--text-muted);">You now have full access to your personalized dashboard environment.</p>
+            </div>
+
+            <button onclick="logout()" class="btn" style="background: transparent; border: 1px solid var(--panel-border); color: var(--text-main);">
+                <i class="fa-solid fa-right-from-bracket" style="margin-right: 8px;"></i> Sign Out
+            </button>
+        </div>
+    </div>
+
+    <script>
+        // Simple logout routing function
+        function logout() {
+            window.location.href = "index.html";
+        }
+    </script>
+</body>
+</html>

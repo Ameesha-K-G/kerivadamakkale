@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sign Up | Modern Auth</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <div class="form-box animate-up">
+            <h2>Create Account</h2>
+            <p class="subtitle">Join us today by creating your account</p>
+            
+            <form id="signupForm" novalidate>
+                <div class="input-group">
+                    <i class="fa-solid fa-user"></i>
+                    <input type="text" id="signupName" placeholder="Full Name" required>
+                    <span class="error-msg" id="nameError"></span>
+                </div>
+
+                <div class="input-group">
+                    <i class="fa-solid fa-envelope"></i>
+                    <input type="email" id="signupEmail" placeholder="Email Address" required>
+                    <span class="error-msg" id="signupEmailError"></span>
+                </div>
+                
+                <div class="input-group">
+                    <i class="fa-solid fa-lock"></i>
+                    <input type="password" id="signupPassword" placeholder="Password (Min 6 characters)" required>
+                    <span class="error-msg" id="signupPasswordError"></span>
+                </div>
+                
+                <div class="form-actions">
+                    <label class="remember-me">
+                        <input type="checkbox" id="termsCheckbox" required> I agree to the Terms & Conditions
+                    </label>
+                </div>
+                <span class="error-msg" id="termsError" style="display:block; margin-top:-10px; margin-bottom:15px;"></span>
+                
+                <button type="submit" class="btn">Register</button>
+            </form>
+            
+            <div class="switch-form">
+                <p>Already have an account? <a href="index.html">Sign In</a></p>
+            </div>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
